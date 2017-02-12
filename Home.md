@@ -13,5 +13,8 @@ MacSG has the option to install a custom protocol handler for `macsg:` links.  R
 "service" should be either "twitch" or "rtmp".  You can run this from the Run prompt (Windows key + R), or by creating a hyperlink such as http://rtmp.condorleague.tv/macsg/service,stream1,stream2,stream3,stream4
 
 ## File locations
-MacSG writes the name of streams generated, as well as scores (controlled with the up-down boxes) to text files.  These can be found at C:\Users\USERNAME\AppData\Roaming\MacSG\streamer(1-4).txt and C:\Users\USERNAME\AppData\Roaming\MacSG\score(1-4).txt
+MacSG writes the name of streams generated, as well as scores (controlled with the up-down boxes) to text files.  These can be found at: 
+* C:\Users\USERNAME\AppData\Roaming\MacSG\streamer(1-4).txt
+* C:\Users\USERNAME\AppData\Roaming\MacSG\score(1-4).txt
 
+Also within that folder is streamlist.conf, a plain text list of all racers generated (1 user per line).  This is used to configure autocompletion when typing into the text boxes.  You can edit this either externally, or internally from the File menu.
